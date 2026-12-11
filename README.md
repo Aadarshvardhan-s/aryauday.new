@@ -1,2 +1,2 @@
 # aryauday.new
-aryauday second part
+aryauday new to old shifting
